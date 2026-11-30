@@ -4,7 +4,11 @@
 
 ### AI Agent & RAG Developer — LangGraph · FastAPI · Live Deployed
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Shipping+deployed+AI+systems%2C+end+to+end.;RAG+with+citations+%7C+Multi-agent+orchestration;LangGraph+%7C+FastAPI+%7C+Groq+%7C+MCP;Open+to+full-time+AI+Developer+roles." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Shipping+deployed+AI+systems%2C+end+to+end.;RAG+with+citations+%7C+Multi-agent+orchestration;LangGraph+%7C+FastAPI+%7C+Groq+%7C+MCP;Open+to+full-time+AI+Engineer+roles+%C2%B7+2027+grad." alt="Typing SVG" />
+
+<br/>
+
+**RAG with CI-gated evals · LoRA fine-tune: 17.7% → 88.5% verdict accuracy · 10+ live demos**
 
 <br/>
 
@@ -18,9 +22,10 @@
 
 <table>
 <tr>
-<td align="center"><b>5.0★</b><br/><sub>Freelance client rating (Upwork)</sub></td>
+<td align="center"><b>5.0★</b><br/><sub><a href="https://www.upwork.com/freelancers/ayushtomar">Freelance client rating (Upwork)</a></sub></td>
 <td align="center"><b>Live</b><br/><sub><a href="https://intellect-docs-ai.vercel.app/eval">AskMyDocs eval dashboard</a>, CI-gated</sub></td>
-<td align="center"><b>1</b><br/><sub>Model published on Hugging Face</sub></td>
+<!-- TODO: add a 4th cell with one real AskMyDocs eval number, e.g. "<b>0.9x</b> faithfulness on N questions (as of date)" -->
+<td align="center"><b>1</b><br/><sub><a href="https://huggingface.co/Kus-hal/resume-screener-lora">Model published on Hugging Face</a></sub></td>
 </tr>
 </table>
 
@@ -30,12 +35,13 @@
 
 ## About Me
 
-Final-year B.Tech IT student building AI systems that ship — full architecture, backend, frontend, and CI, deployed on Render / Vercel / Streamlit. My flagship work: **AskMyDocs**, a RAG document Q&A tool that cites its exact source and refuses to guess when the answer isn't there. And **SalesAgent**, a lead-scoring agent that turns a LinkedIn URL into a researched cold email in under a minute.
+Final-year B.Tech IT student (MITS Gwalior, 2023–2027) building AI systems that ship: architecture, backend, frontend, CI, and deployment. My flagship work is **AskMyDocs**, a RAG tool that cites its exact source and refuses to guess, and **SalesAgent**, which turns a LinkedIn URL into a researched cold email in under a minute.
 
-- 🎓 B.Tech IT, MITS Gwalior (Final Year, 2023–2027)
-- 🔭 Specializing in RAG pipelines, multi-agent systems, LLM fine-tuning (LoRA/PEFT), and Model Context Protocol (MCP) tool serving
-- 🏆 NPTEL (IIT Kanpur) — Elite, Top 5%, Cloud Computing & Distributed Systems (90%)
 - 💼 Freelance AI Developer on Upwork (5.0/5.0 client rating)
+- 🔭 Specializing in RAG pipelines, multi-agent systems, LLM fine-tuning (LoRA/PEFT), and MCP tool serving
+- 🏆 NPTEL (IIT Kanpur): Elite, Top 5%, Cloud Computing & Distributed Systems (90%)
+
+<!-- TODO: add a line like: 🌱 Currently building: ___ · Learning: ___ -->
 
 ---
 
@@ -46,7 +52,7 @@ Final-year B.Tech IT student building AI systems that ship — full architecture
 <td width="70%">
 
 ### 1. [AskMyDocs](https://github.com/ayush-s-tomar/intellect-docs-ai) — RAG Document Q&A
-[Live Demo](https://intellect-docs-ai.vercel.app/)
+[Live Demo](https://intellect-docs-ai.vercel.app/) · <sub>repo name: `intellect-docs-ai`</sub>
 
 Answers questions over 50-page PDFs in under 3 seconds, returning the exact source chunk and cosine similarity score behind every answer — and withholds an answer instead of hallucinating when the document doesn't cover it. Ships with an LLM-as-judge + keyword-validation eval pipeline wired into CI to catch retrieval regressions before deploy. Current eval numbers are always on the [live dashboard](https://intellect-docs-ai.vercel.app/eval), not hardcoded here.
 
@@ -101,23 +107,26 @@ Not a chatbot — a research agent that decomposes a question into sub-questions
 <tr>
 <td>
 
-### 5. [Self-Healing RAG](https://github.com/ayush-s-tomar/self-healing-rag) — Critique-and-Retry RAG Pipeline
-[Live Demo](https://rag-critic-loop.streamlit.app/)
+### 5. [Portfolio MCP Server](https://github.com/ayush-s-tomar/portfolio-mcp-server) — Published on PyPI & the MCP registry
 
-RAG pipeline that grades its own answers against the retrieved context — if a response isn't grounded, it reformulates the query and retries instead of returning an ungrounded answer.
+A working MCP server exposing 5 tools — project search, stack filtering, resume summary — so any MCP client (Claude, Cursor) can query this portfolio as live, structured data instead of a static page. `pip install portfolio-mcp-server` and it's live in under a minute. Open to contributors: see the [good first issue](https://github.com/ayush-s-tomar/portfolio-mcp-server/issues).
 
-`LangGraph` `Chroma` `Groq` `Streamlit`
+`Python` `MCP (FastMCP SDK)` `stdio transport` `Claude Desktop`
 
 </td>
-<td><sub>Self-critique loop, not a one-shot retrieval.</sub></td>
+<td><sub>Shipped as a package, with outside contributions welcome.</sub></td>
 </tr>
 </table>
 
 ---
 
 <details>
-<summary><b>▶ More projects</b> (voice AI, automation agents, MCP server & more)</summary>
+<summary><b>▶ More projects</b> (voice AI, automation agents, RAG variants & more)</summary>
 <br>
+
+**[Self-Healing RAG](https://github.com/ayush-s-tomar/self-healing-rag)** — [Live Demo](https://rag-critic-loop.streamlit.app/)
+RAG pipeline that grades its own answers against the retrieved context — if a response isn't grounded, it reformulates the query and retries instead of returning an ungrounded answer.
+`LangGraph` `Chroma` `Groq` `Streamlit`
 
 **[LLM Cost Router](https://github.com/ayush-s-tomar/llm-cost-router)** — [Live Demo](https://llm-cost-router.streamlit.app/)
 Heuristic query-complexity classifier that routes requests between a cheap and a far more expensive Groq model, cutting cost significantly on simple queries with no quality loss on complex ones. Live dashboard tracks real spend vs. a same-model baseline.
@@ -154,10 +163,6 @@ Multi-agent CrewAI crew — Researcher, Analyst, and Writer agents collaborate t
 **[JobHunt](https://github.com/ayush-s-tomar/jobhunt)** — [Live Demo](https://jobhunt-ai.streamlit.app/)
 AI-powered Telegram job aggregator — scores every post and auto-applies via email or form-fill. Watches job channels 24/7 so you don't have to.
 `FastAPI` `PostgreSQL` `Groq`
-
-**[Portfolio MCP Server](https://github.com/ayush-s-tomar/portfolio-mcp-server)** — Published on PyPI & the MCP registry
-A working MCP server exposing 5 tools — project search, stack filtering, resume summary — so any MCP client queries this portfolio as live, structured, callable data instead of a static page. `pip install portfolio-mcp-server` and it's live in any MCP client in under a minute.
-`Python` `MCP (FastMCP SDK)` `stdio transport` `Claude Desktop`
 
 **[North Star Support Chatbot](https://github.com/ayush-s-tomar/northstar-chatbot)** — Local only
 AI-powered customer support chatbot for a North Star outdoor gear store, with full conversation handling and escalation logic.
@@ -208,7 +213,6 @@ Elite + Top 5% Topper, 90% (Jan–Mar 2026).
 <div align="center">
 
 ![Ayush's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayush-s-tomar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366f1&icon_color=6366f1&text_color=ffffff&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayush-s-tomar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366f1&text_color=ffffff)
 
 ![GitHub Streak](profile/streak.svg)
 
