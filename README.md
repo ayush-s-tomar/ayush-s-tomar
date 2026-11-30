@@ -4,19 +4,17 @@
 
 ### AI Agent & RAG Developer — LangGraph · FastAPI · Live Deployed
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Shipping+deployed+AI+systems%2C+end+to+end.;RAG+with+citations+%7C+Multi-agent+orchestration;LangGraph+%7C+FastAPI+%7C+Groq+%7C+MCP;Open+to+full-time+AI+Engineer+roles+%C2%B7+2027+grad." alt="Typing SVG" />
+**RAG with CI-gated evals · LoRA fine-tune: 17.7% → 88.5% verdict accuracy**
+
+Open to full-time AI Engineer roles · Graduating 2027
 
 <br/>
 
-**RAG with CI-gated evals · LoRA fine-tune: 17.7% → 88.5% verdict accuracy · 10+ live demos**
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://ayush-s-tomar.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushsinghtomar)
-[![Dev.to](https://img.shields.io/badge/Dev.to-Blog-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/ayushsinghtomar)
-[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/ayushtomar)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushsinghtomar22@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://ayush-s-tomar.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushsinghtomar)
+[![Blog](https://img.shields.io/badge/BLOG-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/ayushsinghtomar)
+[![Hire me on Upwork](https://img.shields.io/badge/HIRE_ME_ON_UPWORK-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/ayushtomar)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushsinghtomar22@gmail.com)
 
 <br/>
 
