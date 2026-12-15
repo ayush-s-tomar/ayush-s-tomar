@@ -6,7 +6,7 @@
 
 Final-year B.Tech IT student at MITS Gwalior · Graduating 2027 · Open to full-time AI Engineer roles
 
-[Portfolio](https://ayush-s-tomar.vercel.app) · [LinkedIn](https://linkedin.com/in/ayushsinghtomar) · [Dev.to](https://dev.to/ayushsinghtomar) · [Email](mailto:ayushsinghtomar22@gmail.com)
+[Portfolio](https://ayush-s-tomar.vercel.app) · [LinkedIn](https://linkedin.com/in/ayushsinghtomar) · [Dev.to](https://dev.to/ayushsinghtomar)
 
 </div>
 
@@ -54,7 +54,7 @@ A Python package that exposes project and profile information to local MCP clien
 
 ## Experience and learning
 
-- Freelance AI Developer on Upwork. Current public profile rating: [5.0/5.0](https://www.upwork.com/freelancers/ayushtomar).
+- Freelance AI Developer on [Upwork](https://www.upwork.com/freelancers/ayushtomar).
 - NPTEL Cloud Computing and Distributed Systems, IIT Kanpur: Elite certificate, Top 5%, 90% (Jan–Mar 2026).
 
 ## Tools I use
@@ -71,4 +71,4 @@ A Python package that exposes project and profile information to local MCP clien
 
 ---
 
-For AI engineering roles or project work, contact me on [LinkedIn](https://linkedin.com/in/ayushsinghtomar) or by [email](mailto:ayushsinghtomar22@gmail.com).
+For AI engineering roles or project work, contact me on [LinkedIn](https://linkedin.com/in/ayushsinghtomar).
