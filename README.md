@@ -20,13 +20,13 @@ I build AI applications end to end: retrieval pipelines, tool-using workflows, e
 
 A Next.js RAG app that answers questions over uploaded documents and shows the retrieved source chunks. The repository includes a live demo, evaluation dashboard, unit tests, and CI checks for tests, lint, types, dependency audit, and production build.
 
-[Live demo](https://intellect-docs-ai.vercel.app/) · [Evaluation dashboard](https://intellect-docs-ai.vercel.app/eval) · [Source](https://github.com/ayush-s-tomar/intellect-docs-ai)
+[Live demo](https://intellect-docs-ai.vercel.app/) · [Evaluation dashboard](https://intellect-docs-ai.vercel.app/eval) · [Case study](case-studies/askmydocs.md) · [Source](https://github.com/ayush-s-tomar/intellect-docs-ai)
 
 ### [Resume Screener](https://github.com/ayush-s-tomar/resume-screener-lora) — LoRA research artifact
 
 A Qwen2.5-0.5B adapter trained to produce structured resume-fit verdicts; LoRA updates 0.44% of the model's parameters. It reports 88.5% verdict accuracy on 96 held-out synthetic examples, compared with 17.7% for the zero-shot baseline. On 36 hand-written resumes, accuracy falls to 44.4%. This is a research artifact, not a hiring tool; the project reports no real-world hiring validation or bias audit. The hosted demo uses a separate, larger Groq model rather than this adapter.
 
-[Repository and evaluation details](https://github.com/ayush-s-tomar/resume-screener-lora) · [Adapter](https://huggingface.co/Kus-hal/resume-screener-lora) · [Live demo](https://resume-screener-finetune.onrender.com/)
+[Repository and evaluation details](https://github.com/ayush-s-tomar/resume-screener-lora) · [Case study](case-studies/resume-screener.md) · [Adapter](https://huggingface.co/Kus-hal/resume-screener-lora) · [Live demo](https://resume-screener-finetune.onrender.com/)
 
 ### [SalesAgent](https://github.com/ayush-s-tomar/salesagent) — researched B2B outreach drafts
 
@@ -50,7 +50,7 @@ A LangGraph RAG system that critiques answers against retrieved evidence, reform
 
 A Python package that exposes project and profile information to local MCP clients over stdio. It includes tool tests, a protocol smoke test, CI, and a browser-based matcher demo. Job-description matching is keyword-based, not a measure of candidate fit.
 
-[PyPI package](https://pypi.org/project/portfolio-mcp-server/) · [Browser demo](https://ayush-s-tomar.github.io/portfolio-mcp-server/) · [Source](https://github.com/ayush-s-tomar/portfolio-mcp-server)
+[PyPI package](https://pypi.org/project/portfolio-mcp-server/) · [Browser demo](https://ayush-s-tomar.github.io/portfolio-mcp-server/) · [Case study](case-studies/portfolio-mcp.md) · [Source](https://github.com/ayush-s-tomar/portfolio-mcp-server)
 
 ## How I work
 
