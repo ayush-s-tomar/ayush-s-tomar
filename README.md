@@ -4,7 +4,7 @@
 
 ### AI engineer building RAG systems, LLM agents, and evaluation tooling
 
-Final-year B.Tech IT student at MITS Gwalior · Graduating 2027 · Open to full-time AI Engineer roles
+Final-year B.Tech IT student at MITS Gwalior · Graduating 2027 · Open to AI Engineer internships and full-time roles
 
 [Portfolio](https://ayush-s-tomar.vercel.app) · [LinkedIn](https://linkedin.com/in/ayushsinghtomar) · [Dev.to](https://dev.to/ayushsinghtomar)
 
