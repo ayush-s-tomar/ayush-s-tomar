@@ -1,114 +1,14 @@
-<svg viewBox="0 0 1256 360" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0a0a14"/>
-      <stop offset="100%" stop-color="#0d0d1a"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#c7c9fb"/>
-    </linearGradient>
-    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
-    </radialGradient>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4c4fc7"/>
-    </marker>
-  </defs>
-
-  <rect width="1256" height="360" fill="url(#bg)"/>
-
-  <!-- left accent bar -->
-  <rect x="0" y="0" width="4" height="360" fill="#4338ca" opacity="0.7"/>
-
-  <!-- ===== TOP: agent/graph pipeline graphic (right side) ===== -->
-  <g stroke="#3730a3" stroke-width="1.4" fill="none" opacity="0.6">
-    <path d="M 700 60 L 700 100 L 786 100" marker-end="url(#arrow)"/>
-    <path d="M 794 100 L 934 100" marker-end="url(#arrow)"/>
-    <path d="M 940 100 L 1040 100" marker-end="url(#arrow)"/>
-    <path d="M 1040 100 L 1146 100" marker-end="url(#arrow)"/>
-    <path d="M 940 106 L 940 194" marker-end="url(#arrow)"/>
-    <path d="M 850 200 L 934 200" marker-end="url(#arrow)"/>
-    <path d="M 856 200 L 1000 200 L 1000 254" marker-end="url(#arrow)"/>
-    <path d="M 1000 260 L 1096 260" marker-end="url(#arrow)"/>
-    <path d="M 700 100 L 700 200 L 756 200" marker-end="url(#arrow)"/>
-  </g>
-  <!-- nodes -->
-  <g>
-    <circle cx="700" cy="60" r="18" fill="url(#nodeGlow)"/>
-    <circle cx="700" cy="60" r="5" fill="#818cf8"/>
-
-    <circle cx="790" cy="100" r="18" fill="url(#nodeGlow)"/>
-    <rect x="770" y="86" width="40" height="28" rx="4" fill="none" stroke="#6366f1" stroke-width="1.2"/>
-    <line x1="778" y1="86" x2="778" y2="114" stroke="#6366f1" stroke-width="1"/>
-    <line x1="786" y1="86" x2="786" y2="114" stroke="#6366f1" stroke-width="1"/>
-    <line x1="794" y1="86" x2="794" y2="114" stroke="#6366f1" stroke-width="1"/>
-    <line x1="802" y1="86" x2="802" y2="114" stroke="#6366f1" stroke-width="1"/>
-
-    <circle cx="940" cy="100" r="6" fill="#818cf8"/>
-    <circle cx="1040" cy="100" r="6" fill="#818cf8"/>
-    <circle cx="1150" cy="100" r="18" fill="url(#nodeGlow)"/>
-    <circle cx="1150" cy="100" r="5" fill="#a5b4fc"/>
-
-    <circle cx="940" cy="200" r="6" fill="#818cf8"/>
-    <circle cx="850" cy="200" r="6" fill="#818cf8"/>
-    <circle cx="780" cy="200" r="18" fill="url(#nodeGlow)"/>
-    <rect x="760" y="186" width="40" height="28" rx="4" fill="none" stroke="#6366f1" stroke-width="1.2"/>
-    <line x1="768" y1="186" x2="768" y2="214" stroke="#6366f1" stroke-width="1"/>
-    <line x1="776" y1="186" x2="776" y2="214" stroke="#6366f1" stroke-width="1"/>
-    <line x1="784" y1="186" x2="784" y2="214" stroke="#6366f1" stroke-width="1"/>
-    <line x1="792" y1="186" x2="792" y2="214" stroke="#6366f1" stroke-width="1"/>
-
-    <circle cx="1000" cy="200" r="6" fill="#818cf8"/>
-    <circle cx="1000" cy="260" r="6" fill="#818cf8"/>
-    <circle cx="1100" cy="260" r="18" fill="url(#nodeGlow)"/>
-    <circle cx="1100" cy="260" r="5" fill="#a5b4fc"/>
-  </g>
-
-  <!-- ===== LEFT: identity block ===== -->
-  <!-- open to work pill -->
-  <rect x="90" y="46" width="164" height="30" rx="15" fill="#0f2e22" stroke="#1a7a4f" stroke-width="1"/>
-  <circle cx="108" cy="61" r="4" fill="#2ecc82"/>
-  <text x="122" y="66" font-family="Fira Code, monospace" font-size="12" font-weight="600" fill="#4ade80" letter-spacing="1">OPEN TO WORK</text>
-
-  <!-- name -->
-  <text x="90" y="150" font-family="Fira Code, monospace" font-size="58" font-weight="700" fill="url(#nameGrad)">Ayush Singh Tomar</text>
-  <rect x="90" y="164" width="560" height="3" fill="url(#glow)"/>
-
-  <!-- subtitle -->
-  <text x="90" y="204" font-family="Fira Code, monospace" font-size="17" font-weight="600" fill="#a5a9e8" letter-spacing="1.5">AI ENGINEER · AGENT BUILDER · LLM SYSTEMS</text>
-  <text x="90" y="228" font-family="Fira Code, monospace" font-size="13" fill="#6b6f9e">Building real AI tools, not wrappers.</text>
-
-  <!-- skill chips -->
-  <g font-family="Fira Code, monospace" font-size="13" font-weight="600" fill="#c7c9fb">
-    <rect x="90" y="254" width="72" height="30" rx="15"  fill="#1a1a2e" stroke="#33335a"/>
-    <text x="106" y="274">Python</text>
-
-    <rect x="172" y="254" width="82" height="30" rx="15" fill="#1a1a2e" stroke="#33335a"/>
-    <text x="188" y="274">FastAPI</text>
-
-    <rect x="264" y="254" width="102" height="30" rx="15" fill="#1a1a2e" stroke="#33335a"/>
-    <text x="280" y="274">LangGraph</text>
-
-    <rect x="376" y="254" width="66" height="30" rx="15" fill="#1a1a2e" stroke="#33335a"/>
-    <text x="392" y="274">Groq</text>
-
-    <rect x="452" y="254" width="70" height="30" rx="15" fill="#1a1a2e" stroke="#33335a"/>
-    <text x="468" y="274">React</text>
-
-    <rect x="532" y="254" width="82" height="30" rx="15" fill="#1a1a2e" stroke="#33335a"/>
-    <text x="548" y="274">CrewAI</text>
-
-    <rect x="624" y="254" width="98" height="30" rx="15" fill="#1a1a2e" stroke="#33335a"/>
-    <text x="640" y="274">Supabase</text>
-  </g>
-
-  <!-- github handle -->
-  <text x="90" y="318" font-family="Fira Code, monospace" font-size="14" fill="#6366f1">github.com/ayush-s-tomar</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="360" viewBox="0 0 1256 360" role="img" aria-label="Ayush Singh Tomar, AI Engineer. RAG systems, LLM agents, evaluation. Open to full-time roles." xmlns:c2pa="http://c2pa.org/manifest">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0c18"/><stop offset="1" stop-color="#17183a"/></linearGradient></defs>
+<rect width="1256" height="360" rx="16" fill="url(#b)"/><rect x="72" y="52" width="370" height="44" rx="22" fill="#0f2e22" stroke="#2ecc82"/><circle cx="98" cy="74" r="6" fill="#2ecc82"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="116" y="81" font-size="20" font-weight="600" fill="#6ee7a8">Open to full-time AI roles</text>
+<text x="70" y="178" font-size="68" font-weight="700" fill="#fff">Ayush Singh Tomar</text>
+<text x="72" y="232" font-size="34" font-weight="600" fill="#a5b4fc">AI Engineer</text>
+<text x="72" y="278" font-size="26" fill="#d5d7f5">RAG systems · LLM agents · Evaluation</text>
+<text x="72" y="322" font-size="20" fill="#8c90c4">Python · FastAPI · LangGraph</text>
+<path d="M990 80V280" stroke="#6366f1" stroke-width="3"/>
+<rect x="890" y="46" width="200" height="50" rx="12" fill="#1d1f45" stroke="#6366f1" stroke-width="2"/><text x="990" y="79" text-anchor="middle" font-size="22" font-weight="600" fill="#e0e2ff">Retrieve</text>
+<rect x="890" y="118" width="200" height="50" rx="12" fill="#1d1f45" stroke="#6366f1" stroke-width="2"/><text x="990" y="151" text-anchor="middle" font-size="22" font-weight="600" fill="#e0e2ff">Reason</text>
+<rect x="890" y="190" width="200" height="50" rx="12" fill="#1d1f45" stroke="#6366f1" stroke-width="2"/><text x="990" y="223" text-anchor="middle" font-size="22" font-weight="600" fill="#e0e2ff">Evaluate</text>
+<rect x="890" y="262" width="200" height="50" rx="12" fill="#1d1f45" stroke="#6366f1" stroke-width="2"/><text x="990" y="295" text-anchor="middle" font-size="22" font-weight="600" fill="#e0e2ff">Ship</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyODVlYTAyNS04ZTNmLTRiMWItYjA3NS0wYzkxODMzODY0ZmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDRH1U05EGEsf02WJhlg5NQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1ZmJlYmFhZi03NGYwLTRjMGQtYTM3Ni01MzNjNTc0NWY2N2ZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDZla4JUbW425EOmK4GJSNgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDIaSeaSX+gjsN+IOr5OjLYZ1nrvWwev9KybUX86NeM+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAdBxnQ925FK+TpoJOH0vKYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFtQUVFUlpXxLa/nl3S0sLAha2bmaliGexqD3qJPfjIfZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQf6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI4NWVhMDI1LThlM2YtNGIxYi1iMDc1LTBjOTE4MzM4NjRmYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBlYzA5Y2NiLTZkODItNDQ0Yi1iNDU0LTYzZGFlMDE1NWZkMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAMhpJ5pJf6COw34g6vk6MthnWeu9bB6/0rJtRfzo14z6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggC+wZUC7jLPB/UTYgtAsEzVVjuQBZl1v/NGBAmsZ6sPKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7upnLBIXoJh+/Fc+dpk1vBceJspoKYfNlBeLueSQGn10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOFWTCibaCkWwk1i8a0PImgolGrtQvy9vjb1Pza3QcD+sEwT2YSYRSRTHcQdrZV+aAykmmLyvwsyGteFryaWOQA=</c2pa:manifest></metadata></svg>
