@@ -48,7 +48,7 @@ Fine-tuned Qwen2.5-0.5B: verdict accuracy rose from 17.7% to 88.5% on synthetic 
 
 ### [StartupScope](https://github.com/ayush-s-tomar/startupscope): company research reports
 
-A three-stage CrewAI and FastAPI pipeline with live progress, compare mode and PDF export.
+A three-stage LLM pipeline (research, analyze, write) built with FastAPI and Groq, with live progress, compare mode and PDF export.
 
 [Live demo](https://startupscope-q76d.onrender.com/) · [Source](https://github.com/ayush-s-tomar/startupscope)
 
