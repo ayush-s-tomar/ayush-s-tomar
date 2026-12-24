@@ -79,7 +79,7 @@ A three-stage LLM pipeline (research, analyze, write) built with FastAPI and Gro
 
 ## Writing
 
-- [I built a multi-agent AI system that researches any startup in under 90 seconds](https://dev.to/ayushsinghtomar/i-built-a-multi-agent-ai-system-that-researches-any-startup-in-under-90-seconds-iai)
+- [I built a three-stage LLM pipeline that researches any startup](https://dev.to/ayushsinghtomar/i-built-a-multi-agent-ai-system-that-researches-any-startup-in-under-90-seconds-iai)
 - [I Built an AI Agent That Thinks Before It Answers—and Loops Back When It Doesn't Know Enough](https://dev.to/ayushsinghtomar/i-built-an-ai-agent-that-thinks-before-it-answers-and-loops-back-when-it-doesnt-know-enough-39o)
 - [Two Bugs That Almost Shipped in My Agentic RAG Assistant](https://dev.to/ayushsinghtomar/two-bugs-that-almost-shipped-in-my-agentic-rag-assistant-2fm0)
 
