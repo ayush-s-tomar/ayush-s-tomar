@@ -24,7 +24,7 @@ A LangGraph agent that plans, searches, fills gaps and returns a cited report.
 
 ### [SalesAgent](https://github.com/ayush-s-tomar/salesagent): B2B outreach drafts
 
-Researches a lead, scores it with a Random Forest (synthetic training data) and drafts an evidence-based email.
+Researches a lead, scores it with a Random Forest (synthetic training data) and drafts a fact-grounded email.
 
 [Live demo](https://salesagent-theta.vercel.app/) · [Build notes](https://dev.to/ayushsinghtomar/i-got-tired-of-writing-cold-emails-so-i-built-an-ai-agent-to-do-it-for-me-2m4h) · [Source](https://github.com/ayush-s-tomar/salesagent)
 
